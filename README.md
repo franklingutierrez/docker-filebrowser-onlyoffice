@@ -1,4 +1,5 @@
 # Filebrowser + OnlyOffice Document Server (Docker)
+<img width="1420" height="717" alt="image" src="https://github.com/user-attachments/assets/446b77df-0929-4508-9fda-010b5f5042d2" />
 
 Despliegue de **Filebrowser** integrado con **OnlyOffice Document Server** mediante Docker Compose, adaptado para servidores donde los puertos 80 y 8080 ya están en uso.
 
