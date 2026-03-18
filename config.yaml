@@ -1,0 +1,25 @@
+server:
+  port: 80
+  sources:
+    - path: /documents
+      name: Documentos
+    - path: /photos
+      name: Fotos
+    - path: /movies
+      name: Vídeos
+      config:
+        defaultEnabled: true
+frontend:
+  name: "FileBrowser"
+auth:
+  adminUsername: admin
+  adminPassword: admin
+  methods:
+    password:
+      enabled: true
+integrations:
+  media:
+    ffmpegPath: "/usr/local/bin"
+  office:
+    url: "http://192.168.201.250:8443"
+    secret: 066a60a2e469df3b6fa0b45e92c920062a01287f
